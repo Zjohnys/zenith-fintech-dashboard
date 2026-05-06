@@ -1,0 +1,34 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-zenith-cream: #F8FAFC;
+  --color-zenith-navy: #0F172A;
+  --color-zenith-cyan: #06B6D4;
+  --color-zenith-cyan-dark: #0891B2;
+  --color-zenith-pastel-cyan: #CFFAFE;
+  --color-zenith-pastel-blue: #DBEAFE;
+  --color-zenith-pastel-indigo: #E0E7FF;
+  --color-zenith-text-dark: #0F172A;
+  --color-zenith-text-light: #64748B;
+  --color-zenith-gray-50: #F8FAFC;
+  --color-zenith-gray-100: #F1F5F9;
+  --color-zenith-gray-200: #E2E8F0;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+body {
+  background-color: var(--color-zenith-cream);
+  color: var(--color-zenith-text-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Esconder barra de rolagem mas manter funcionamento */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
